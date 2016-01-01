@@ -1,6 +1,6 @@
 Welcome to the Wikireview wiki!
 
-This page contains all my progress and documentation related to building the Wikipedia Accuracy Review bot in Python under mentor James Salsman. More information can be found here : https://phabricator.wikimedia.org/T89416
+These pages contain all my progress and documentation related to building the Wikipedia Accuracy Review bot in Python under mentor James Salsman. More information can be found here : https://phabricator.wikimedia.org/T89416
 
 Synopsis:
 Create a medawiki-utilities bot to find articles in given categories, category trees, and lists. For each such article, find passages with (1) facts and statistics which are likely to have become out of date and have not been updated in a given number of years, and optionally (2) phrases which are likely unclear. Add an indication of the location and the text of those passages either to the page in question using templates, to a bookkeeping page with other page names as headings, and/or to a database local to the bot.
